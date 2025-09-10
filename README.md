@@ -34,6 +34,7 @@ End-to-end toolkit to analyze public-sector RFPs and produce actionable planning
      - Expects `..\ITN Solicitation Document.PDF`
    - Explicit paths: `python enhanced_analysis.py --pdf "..\MyRFP.pdf" --out "..\rfp_analysis"`
    - Helper: `./run_analysis.ps1 -Pdf "..\MyRFP.pdf" -Out "..\rfp_analysis"`
+   - CMD helper (no PowerShell): `scripts\run_analysis.cmd --pdf "..\MyRFP.pdf" --out "..\rfp_analysis"`
 
 ## Outputs (Analyzer)
 
@@ -62,6 +63,12 @@ Write-Host "Created: $zip"
 ```
 
 The smaller distribution bundle is also available as `RFP-Analyzer-Package.zip` in the repo root.
+
+### Windows CMD helpers (no PowerShell required)
+
+- Run analyzer: `scripts\run_analysis.cmd --pdf "..\MyRFP.pdf" --out "..\rfp_analysis"`
+- Create full zip backup: `scripts\package_full.cmd [optional_output.zip]`
+- Publish to GitHub: `scripts\publish_github.cmd https://github.com/SyzygyBlue/proposal-responder-cost-estimator.git`
 
 ## Version Control and GitHub
 
