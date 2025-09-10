@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "modules": [
+    {"name": "Chat Core", "categories": ["nlp", "localization"], "tags": ["language-understanding", "i18n", "sentiment"]},
+    {"name": "Content & Data", "categories": ["data_integration", "document_parsing"], "tags": ["web-scraping", "file-ingestion"]},
+    {"name": "Integrations", "categories": ["integration", "channels", "notifications"], "tags": ["crm", "ivr", "social", "sms"]},
+    {"name": "Security & Compliance", "categories": ["security"], "tags": ["privacy", "audit"]},
+    {"name": "Analytics & Telemetry", "categories": ["analytics"], "tags": ["reporting", "telemetry"]},
+    {"name": "Accessibility & UX", "categories": ["accessibility"], "tags": ["wcag-2.1"]},
+    {"name": "Infrastructure", "categories": ["infrastructure"], "tags": ["routing"]},
+    {"name": "Enablement & PMO", "categories": ["enablement", "general"], "tags": ["training-support"]}
+  ],
+  "defaults": {
+    "fallback_module": "Enablement & PMO"
+  }
+}

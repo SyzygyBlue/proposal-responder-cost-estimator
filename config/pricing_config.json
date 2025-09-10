@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "currency": "USD",
+  "hours_per_day": 8,
+  "rates": {
+    "Project Manager": 140,
+    "Business Analyst": 110,
+    "NLP Engineer": 150,
+    "Backend Engineer": 130,
+    "Data Engineer": 130,
+    "Integrations Engineer": 135,
+    "DevOps/SRE": 140,
+    "Frontend/UX": 120,
+    "QA Engineer": 100
+  },
+  "overhead_pct": 0.15,
+  "contingency_pct": 0.20,
+  "risk_reserve_pct": 0.10,
+  "profit_pct": 0.18,
+  "liquidated_damages": {
+    "enabled": true,
+    "mode": "ratio_to_total_price",
+    "ratio": 0.05,
+    "notes": "Allocates 5% of the total price as a cushion for potential liquidated damages exposure. Adjust based on agency litigiousness."
+  },
+  "milestones": [
+    { "name": "Discovery", "percent": 0.20 },
+    { "name": "Build", "percent": 0.40 },
+    { "name": "Hardening/UAT", "percent": 0.30 },
+    { "name": "Final/Acceptance", "percent": 0.10 }
+  ],
+  "jira": {
+    "project_key": "DORALBOT",
+    "issue_type": "Task"
+  }
+}

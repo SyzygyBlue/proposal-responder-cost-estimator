@@ -1,0 +1,8 @@
+PyPDF2>=3.0.0
+python-docx>=1.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+openai>=0.27.0
+tqdm>=4.65.0
+pyspellchecker>=0.7.2

@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "o_factor": 0.8,
+  "min_floor_days": 1,
+  "p_factors": {
+    "base": 1.4,
+    "category": {
+      "integration": 1.6,
+      "channels": 1.6,
+      "document_parsing": 1.5,
+      "security": 1.5,
+      "analytics": 1.4,
+      "nlp": 1.35,
+      "workflow": 1.3,
+      "infrastructure": 1.35,
+      "accessibility": 1.35,
+      "general": 1.25
+    },
+    "priority": {
+      "must-have": 1.15,
+      "should-have": 1.05,
+      "nice-to-have": 1.0
+    },
+    "dependencies_step": 0.05,
+    "external_systems_step": 0.05
+  },
+  "monte_carlo": {
+    "enabled": false,
+    "iterations": 5000,
+    "distribution": "triangular",
+    "seed": null,
+    "confidence_targets": [0.5, 0.8, 0.9]
+  }
+}

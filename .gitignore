@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.env
+
+# Virtual environments
+scripts/venv/
+venv/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Outputs and archives
+rfp_analysis/
+scripts/archive/
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
